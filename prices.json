@@ -1,0 +1,5 @@
+{
+  "gpt-4o-mini": {"input_per_mtok": 0.15, "output_per_mtok": 0.6},
+  "claude-haiku": {"input_per_mtok": 0.8, "output_per_mtok": 4.0},
+  "local-mistral": {"input_per_mtok": 0.0, "output_per_mtok": 0.0}
+}
